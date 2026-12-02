@@ -1,19 +1,19 @@
-# Rust Everyday Practice 🦀
+# Rust Everyday Practice 
 
 This repository tracks my daily progress and hands-on projects while learning Rust.
 
-## 📂 Projects & Practice Log
+##  Projects & Practice Log
 
 | Folder                                           | Topic / Chapter            | Description                                                                                           |
 | :----------------------------------------------- | :------------------------- | :---------------------------------------------------------------------------------------------------- |
 | [`hello_rust`](./hello_rust)                     | Chapter 1: Getting Started | Basic Rust compilation (`rustc`), `Hello, world!`, and initial Cargo setup (`hello-cargo`).           |
 | [`ch--2--guessing_game`](./ch--2--guessing_game) | Chapter 2: Guessing Game   | Interactive CLI number guessing game using `rand`, `colored`, user input parsing, loops, and `match`. |
 
-## 🛠️ Prerequisites
+##  Prerequisites
 
 - [Rust & Cargo](https://rust-lang.org) installed on your machine.
 
-## 🚀 How to Run Any Project
+##  How to Run Any Project
 
 1. Clone or open the repository:
 
@@ -32,6 +32,6 @@ This repository tracks my daily progress and hands-on projects while learning Ru
    cargo run
    ```
 
-## 📚 Learning Resource
+##  Learning Resource
 
 - [The Rust Programming Language (Official Book)](https://rust-lang.org)
